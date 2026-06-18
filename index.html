@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">MyDevSite</div>
+
+        <nav class="nav-links">
+            <a href="index.html">Главная</a>
+            <a href="about.html">Обо мне</a>
+        </nav>
+
+        <botton type="button", id="themeBtn", class="toggle-theme-btn">🌙</botton>
+    </header>
+    <h1>Привет это мой первый сайт</h1>
+    <p>Я буду учить web-разработку, чтобы стать отличным программистом.</p>
+    <a href="https://www.google.com">Ссылка на Google для проверки.</a>
+    <div class="flex-container">
+        
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhPtQVaTjW7jwe90sJQvM_cPM1qmJDxd0jyA&s" alt="Красивый пиксель арт." width="300">
+        
+        <div>
+            <h3>Мои цели на этот месяц:</h3>
+            <ul>
+                <li>Научиться верстать сайты</li>
+                <li>Научиться программировать на JavaScript</li>
+                <li>Научиться работать с GitHub</li>
+            </ul>
+        </div>
+
+    </div>
+    
+    <section class="projects-section">
+        <h2>Мои будущие фриланс-услуги:</h2>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <div class="card-badge">Популяно</div>
+                
+                <div class="card-content">
+                    <h3>Лендинг под ключ</h3>
+                    <p>Разработка одностраничного сайта для бизнеса с уникальным дизайном и адаптацией под мобильные телефоны.</p>
+                </div>
+
+                <div class="card-action">
+                    <div class="card-price">150$</div>
+                    <button type="button" class="order-btn">Заказать услугу</button>
+                </div>
+                
+            </div>
+
+            <div class="project-card">
+                
+                <div class="card-content">
+                    <h3>Сайт-портфолио</h3>
+                    <p>Стильный и современный сайт для фотографов, дизайнеров или программистов, чтобы показать свои работы дорого.</p>
+                </div>
+
+                <div class="card-action">
+                    <div class="card-price">200$</div>
+                    <button type="button" class="order-btn">Заказать услугу</button>
+                </div>    
+                
+            </div>
+
+            <div class="project-card">
+
+                <div class="card-content">
+                    <h3>Настройка CSS/FlexBox</h3>
+                    <p>Исправление багов, верстка шапок сайтов, адаптация элементов и наведение порядка в стилях вашего проекта.</p>
+                </div>
+                
+                <div class="card-action">
+                    <div class="card-price">50$</div>
+                    <button type="button" class="order-btn">Заказать услугу</button>
+                </div>
+                
+            </div>
+        </div>
+
+    </section>
+    
+    <a href="about.html">
+        <button type="button">Узнать больше обо мне.</button>
+    </a>  
+    
+    <footer class="main-footer">
+        <p>© 2026 Моё первое портфолио. Сделано с душой.</p>
+    </footer>
+
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-window">
+            <h3>🎉 Спасибо за заказ!</h3>
+            <p>Я свяжусь с вами в течение 15 минут для обсуждения деталей вашего проекта.</p>
+            <button type="button" class="close-btn" id="closeModalBtn">Отлично!</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
